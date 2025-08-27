@@ -1,0 +1,16 @@
+17ca7b167425ed76e15ca052cc5e7d07 *DESCRIPTION
+ad11e940b0d35f359e1cec33d962bf7d *LICENSE
+eddf9c596a5172233b6646366ff059c3 *NAMESPACE
+5f102a28a33838ba89eb4edc4b09ce74 *R/CLIC.R
+1c7013f41a8baa709f7abce8f00dc0f4 *R/LICnew.R
+deca191be75522081d4bce097b4fd369 *R/beta_AD.R
+f8a415138660b1781dd9ce97c7d9a3a2 *R/beta_cor.R
+90407ab664953ad15e4159248a522de9 *R/cerr.R
+1dda19015f0aa969acee990c150e3ac9 *build/partial.rdb
+70e77eca6102666c44260665ff603f68 *man/CLIC.Rd
+7766bc232da5c17129f284dc37d3e144 *man/LICnew.Rd
+99db5d9bc16b1c6df6e5c9dc93abeb73 *man/beta_AD.Rd
+40ee4e43f7d9a9aaddd67dc37a3d18b2 *man/beta_cor.Rd
+1f977e2096fbe38bb509cbdc4301dc4a *man/cerr.Rd
+f37f59aa84eb2779b4d7635f2d421193 *tests/testthat.R
+e8b6c95fdfb5e7350ff01739378752fe *tests/testthat/test-basic.R
